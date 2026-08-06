@@ -1,0 +1,12 @@
+[
+  { "id": "programming", "name": "Programming", "icon": "Code", "count": 1 },
+  { "id": "web-development", "name": "Web Development", "icon": "Globe", "count": 2 },
+  { "id": "artificial-intelligence", "name": "Artificial Intelligence", "icon": "Cpu", "count": 1 },
+  { "id": "data-science", "name": "Data Science", "icon": "Database", "count": 1 },
+  { "id": "cyber-security", "name": "Cyber Security", "icon": "Shield", "count": 1 },
+  { "id": "self-development", "name": "Self Development", "icon": "Flame", "count": 2 },
+  { "id": "psychology", "name": "Psychology", "icon": "Brain", "count": 1 },
+  { "id": "novels", "name": "Novels", "icon": "BookOpen", "count": 1 },
+  { "id": "business", "name": "Business", "icon": "Briefcase", "count": 1 },
+  { "id": "finance", "name": "Finance", "icon": "DollarSign", "count": 1 }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Robert C. Martin",
+    "bio": "Known as Uncle Bob, he is a software engineer and author. A co-author of the Agile Manifesto, he is a leading advocate for clean code and craftsmanship.",
+    "image": "/assets/images/authors/robert-martin.jpg",
+    "booksCount": 1
+  },
+  {
+    "id": 2,
+    "name": "James Clear",
+    "bio": "An American author, entrepreneur, and photographer, best known for his bestseller 'Atomic Habits' focusing on habits, decision-making, and continuous improvement.",
+    "image": "/assets/images/authors/james-clear.jpg",
+    "booksCount": 1
+  },
+  {
+    "id": 3,
+    "name": "Maximilian Schwarzmüller",
+    "bio": "A professional web developer and top-rated online instructor. He has taught millions of students globally through Udemy, specializing in React, Angular, and Node.js.",
+    "image": "/assets/images/authors/max.jpg",
+    "booksCount": 1
+  },
+  {
+    "id": 4,
+    "name": "Cal Newport",
+    "bio": "A computer science professor at Georgetown University who writes about the intersection of technology, work, and the quest for find depth in an increasingly distracted world.",
+    "image": "/assets/images/authors/cal-newport.jpg",
+    "booksCount": 1
+  }
+]
